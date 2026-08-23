@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://muneebmahmood.github.io/sitemap.xml
+Sitemap: https://muneeb-my.github.io/sitemap.xml
